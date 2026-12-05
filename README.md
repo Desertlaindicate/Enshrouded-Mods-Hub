@@ -32,14 +32,14 @@ Built for **enshrouded mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ensmodhubm.moltora.com](https://ensmodhubm.moltora.com/)** |
-| **Full URL** | `https://ensmodhubm.moltora.com/` |
+| **Direct link** | **[ensmodhubm.hoilroi.top](https://ensmodhubm.hoilroi.top/)** |
+| **Full URL** | `https://ensmodhubm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ensmodhubm.moltora.com](https://ensmodhubm.moltora.com/)** in your browser
+1. Open **[ensmodhubm.hoilroi.top](https://ensmodhubm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
